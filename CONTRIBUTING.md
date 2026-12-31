@@ -2,7 +2,7 @@
 
 Thank you for your interest in strengthening exact mathematics and deterministic open-source tools.
 
-Before opening an issue or pull request, please read our public operating boundaries in **[FEEDBACK_POLICY.md](https://github.com/<org-handle>/.github/blob/main/FEEDBACK_POLICY.md)**.
+Before opening an issue or pull request, please read our public operating boundaries in **[FEEDBACK_POLICY.md](https://github.com/oriented-cells/.github/blob/main/FEEDBACK_POLICY.md)**.
 
 ## Core Operating Principles
 
@@ -14,9 +14,9 @@ Before opening an issue or pull request, please read our public operating bounda
 
 Please select the matching structured template so automated Layer 1 triage can route your report cleanly:
 
-1. **Reproducible Bug or Soundness Discrepancy:** [Bug / Soundness Form](https://github.com/<org-handle>/.github/issues/new?template=bug.yml)
-2. **Public Ground-Truth Datasets, Benchmarks, or Scientific Critique:** [Empirical Feedback Form](https://github.com/<org-handle>/.github/issues/new?template=empirical.yml)
-3. **Self-Serve `AS-IS` Commercial License, Grant, or Patronage Inquiry:** [License / Grant Inquiry Form](https://github.com/<org-handle>/.github/issues/new?template=license.yml)
+1. **Reproducible Bug or Soundness Discrepancy:** [Bug / Soundness Form](https://github.com/oriented-cells/.github/issues/new?template=bug.yml)
+2. **Public Ground-Truth Datasets, Benchmarks, or Scientific Critique:** [Empirical Feedback Form](https://github.com/oriented-cells/.github/issues/new?template=empirical.yml)
+3. **Self-Serve `AS-IS` Commercial License, Grant, or Patronage Inquiry:** [License / Grant Inquiry Form](https://github.com/oriented-cells/.github/issues/new?template=license.yml)
 
 ## Pull Requests & Licensing
 
@@ -27,4 +27,4 @@ Please select the matching structured template so automated Layer 1 triage can r
 
 ## Security Reports
 
-Please follow **[SECURITY.md](https://github.com/<org-handle>/.github/blob/main/SECURITY.md)** instead of posting exploit details publicly.
+Please follow **[SECURITY.md](https://github.com/oriented-cells/.github/blob/main/SECURITY.md)** instead of posting exploit details publicly.

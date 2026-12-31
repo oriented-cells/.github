@@ -1,9 +1,5 @@
 # Central organization funding configuration (.github/FUNDING.yml)
-# Automatically displays the "Sponsor" button across all repositories in the organization.
-# Replace placeholders before pushing to github.com/<org-handle>/.github
-# Note: comment out `github:` until GitHub Sponsors profile approval completes.
+# Automatically displays the Sponsor button across organization repositories.
 
-github: [<sponsor-handle>]
-ko_fi: <kofi-handle>
-polar: <polar-handle>
-custom: ["https://<project-domain-or-workers-dev>/support.html"]
+# github: [<sponsor-handle>]  # enable after GitHub Sponsors approval
+custom: ["https://oriented-cells-site.oriented-cells.workers.dev/support.html"]

@@ -7,7 +7,7 @@ All repositories published under this organization are maintained independently 
 ## How to Report a Vulnerability
 
 1. **Preferred (private on GitHub):** Use **GitHub Private Vulnerability Reporting** (*Security -> Advisories -> Report a vulnerability*) on the affected repository whenever enabled.
-2. **Project contact channel:** If private advisories are unavailable for a repository, send a concise technical report to `contact@<project-domain>` (or open a non-confidential pointer via the structured [Bug / Soundness Form](https://github.com/<org-handle>/.github/issues/new?template=bug.yml) without publishing exploit secrets).
+2. **Project contact channel:** If private advisories are unavailable for a repository, send a concise technical report to `oriented.cells@gmail.com` (or open a non-confidential pointer via the structured [Bug / Soundness Form](https://github.com/oriented-cells/.github/issues/new?template=bug.yml) without publishing exploit secrets).
 
 ## What to Include
 
