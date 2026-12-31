@@ -1,0 +1,72 @@
+name: "Bug or Soundness Report (Reproducible)"
+description: "Report a reproducible bug, arithmetic mismatch, or formal verification / soundness issue."
+title: "[bug]: "
+labels: ["triage", "bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve precision and reliability.
+        Please read `FEEDBACK_POLICY.md` first: all packages are maintained asynchronously (`AS-IS`, no SLA).
+        Reports without a minimal reproducible example may be closed at Layer 1 triage.
+
+  - type: input
+    id: package
+    attributes:
+      label: "Package / Repository and Exact Version"
+      description: "Exact package name, version tag (or commit hash), and Lean 4 / Python version."
+      placeholder: "e.g. exactlink-z v1.2.2, Python 3.12.7 / Lean v4.38.0-rc2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: "Issue Category"
+      options:
+        - "Soundness / mathematical correctness discrepancy"
+        - "Deterministic output mismatch / arithmetic error"
+        - "Packaging, installation, or CLI crash"
+        - "Performance regression or unexpected memory spike"
+        - "Documentation inaccuracy"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: "Operating System & Hardware"
+      placeholder: "e.g. Ubuntu 24.04 x86_64, Windows 11, macOS ARM64"
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: "Minimal Reproducible Example"
+      description: "Exact command and minimal self-contained input needed to reproduce the issue deterministically."
+      placeholder: |
+        Command:
+        ...
+        Input:
+        ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: "Expected vs. Observed Output"
+      description: "Paste the exact observed output/traceback and explain why it differs from the documented specification."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: "Pre-Submission Checks"
+      options:
+        - label: "I verified this is not already listed under the package's documented known boundaries."
+          required: true
+        - label: "I understand this project is maintained asynchronously (`AS-IS`, no SLA or custom work guarantee)."
+          required: true

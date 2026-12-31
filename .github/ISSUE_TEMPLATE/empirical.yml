@@ -1,0 +1,60 @@
+name: "Empirical Dataset, Benchmark, or Scientific Critique"
+description: "Share public ground-truth datasets, independent reproduction benchmarks, or technical scientific critique."
+title: "[empirical]: "
+labels: ["triage", "empirical"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We strongly welcome independent empirical validation, public ground-truth datasets, and rigorous scientific critique.
+        Every submission is reviewed asynchronously without SLA (`FEEDBACK_POLICY.md`).
+
+  - type: dropdown
+    id: domain
+    attributes:
+      label: "Research Area / Tool"
+      options:
+        - "Formal Core (OrientedCells Lean 4 / Manuscripts #1 & #2)"
+        - "Zero-Mathlib Libraries (ExactRankCert / ExactKnotZ / CubicalDEC / PeriodSchurZ)"
+        - "Systems Biology (RAF-CRNT-Audit / BiGG / Ground-Truth SL)"
+        - "Structural Biology & Topology (ExactLink-Z / PDB)"
+        - "Materials & Energy (IonicLoop-XRay / SLM-BitSlice3D / FermatRegge-NDT)"
+        - "Verification, Isolation & Ledgers (LeanKernel-FastTrack / HiddenState-Witness / CycleLedger-Cert)"
+        - "Thermodynamic Principles / Cross-Domain Theory"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Concise Technical Summary"
+      description: "What empirical data, benchmark, counterexample, or methodological critique are you sharing?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: provenance
+    attributes:
+      label: "Primary Sources, Dataset Provenance & License"
+      description: "Provide DOI, arXiv ID, public database URL, dataset version, and confirmation that the data is publicly shareable."
+      placeholder: "e.g. DOI / arXiv / Zenodo / public database link + license"
+    validations:
+      required: true
+
+  - type: textarea
+    id: measurements
+    attributes:
+      label: "Directly Measured Numbers or Boundary Conditions (Optional)"
+      description: "Include recall, FP/FN counts, runtime, RAM, or exact conditions under which a method succeeded or failed."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: "Confirmation"
+      options:
+        - label: "All shared data and references are public or properly licensed for open discussion (no confidential or private data)."
+          required: true
+        - label: "I understand feedback is reviewed asynchronously (`AS-IS`, no guaranteed response time)."
+          required: true

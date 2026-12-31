@@ -1,0 +1,50 @@
+name: "Self-Serve AS-IS Commercial License or Grant Inquiry"
+description: "Ask a factual question about one-time AS-IS commercial licensing (via Merchant of Record) or open-science grants."
+title: "[license/grant]: "
+labels: ["triage", "license"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please note our strict low-pressure policy (`FEEDBACK_POLICY.md`):
+        - Commercial licenses are offered strictly as **one-time self-serve `AS-IS` purchases** via Merchant of Record (no SLA, no custom consulting, no bespoke development).
+        - Open-science grants apply strictly to designated open-source packages and never involve surrendering proprietary IP.
+        - Do **not** post confidential data, NDAs, or private personal information in public GitHub Issues.
+
+  - type: dropdown
+    id: inquiry_type
+    attributes:
+      label: "Inquiry Type"
+      options:
+        - "One-time AS-IS commercial license question (Dual-License package)"
+        - "One-time AS-IS on-premises package license question"
+        - "Independent open-science / OSS grant collaboration"
+        - "Billing / Merchant of Record receipt question"
+    validations:
+      required: true
+
+  - type: input
+    id: target_asset
+    attributes:
+      label: "Target Tool or Package"
+      placeholder: "e.g. IonicLoop-XRay, HiddenState-Witness, FermatRegge-NDT, CycleLedger-Cert"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "Factual Question (Public-Safe)"
+      description: "Describe the license scope or grant program question concisely without private data."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: low_pressure_ack
+    attributes:
+      label: "Scope Acknowledgement"
+      options:
+        - label: "I confirm this inquiry is NOT a request for bespoke consulting, custom feature development, or an SLA contract."
+          required: true
+        - label: "I have not included confidential company data or private contact details in this public form."
+          required: true
