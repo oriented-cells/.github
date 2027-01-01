@@ -2,11 +2,11 @@
 
 **Exact Foundations. Verifiable Tools. Useful Today.**
 
-OrientedCells is an independent research project exploring whether complex phenomena across physics, topology, materials, biology, and computation share simple, deterministic, energy-conserving local mechanisms — while turning every proven mathematical result into standalone, zero-float, zero-RNG tools that deliver practical value today regardless of any grand theory.
+OrientedCells is an independent research project exploring whether complex phenomena across physics, topology, materials, biology, and computation share simple, deterministic, energy-conserving local mechanisms — while turning every proven mathematical result into standalone, exact-integer, zero-RNG tools that deliver practical value today regardless of any grand theory.
 
-- **Website (EN / CZ):** `https://oriented-cells-site.oriented-cells.workers.dev` · **[Live Demo Gallery (5 Real Outputs & Lean 4 Cert)](https://oriented-cells-site.oriented-cells.workers.dev/demos.html)** · **[Breakthroughs & Progress](https://oriented-cells-site.oriented-cells.workers.dev/progress.html)** · **[Verified Findings & Data Curation](https://oriented-cells-site.oriented-cells.workers.dev/progress.html#verified-findings)**
-- **Formal Lean 4 verification (4-Zone Gradual Release):** **405** `PURE` theorems **publicly downloadable & verifiable today** across **5** standalone zero-Mathlib `M3` libraries (`17` modules, `< 2 s` build, **52/52** forged certificates rejected `rc=1`) + **3,032** theorems in our early-stage **internal research core** (**3,437** total across **107** modules: `44` core + `28` math + `18` physics + `17` `M3` · `0` `sorry` · `0` `native_decide` · `0` non-standard axioms · `0` RNG). Mature core parts are released gradually as public prior art for ordinary people rather than prematurely exposed to corporate capture ([Public Framework & 4-Zone Policy](https://oriented-cells-site.oriented-cells.workers.dev/research.html#public-framework)).
-- **Operating ethos:** Calm, independent, asynchronous, exact, and low-pressure (`AS-IS`, zero SLA).
+- **Website (Pure EN `/` · Pure CZ `/cz/` · AI Agents `/llms.txt`):** `https://oriented-cells-site.oriented-cells.workers.dev/` · **[Česky (`/cz/`)](https://oriented-cells-site.oriented-cells.workers.dev/cz/)** · **[5 Live Demos](https://oriented-cells-site.oriented-cells.workers.dev/demos.html)** · **[4 Open Working Papers](https://oriented-cells-site.oriented-cells.workers.dev/research.html#papers)** · **[Progress & Findings](https://oriented-cells-site.oriented-cells.workers.dev/progress.html)** · **[AI Agent Guide (`llms.txt`)](https://oriented-cells-site.oriented-cells.workers.dev/llms.txt)**
+- **Formal Lean 4 verification (transparent split, 4-Zone Gradual Release):** **`405`** **publicly verifiable open MIT Lean 4 theorems** you can download and re-verify locally today across **`5`** standalone zero-Mathlib libraries (`17` modules, `< 2 s` build, **`52/52`** forged certificates rejected `rc=1`) + **`3,092`** machine-verified theorems in our early-stage **internal research core** (**`3,497`** total machine-verified theorems across **`109`** modules: `44` core `1,360` + `29` math `1,374` + `19` physics `358` + `17` open MIT `405` · `0` `sorry` · `0` `native_decide` · `0` non-standard axioms · `0` RNG). Mature core parts are released gradually as public prior art for ordinary people rather than prematurely exposed to corporate capture ([Public Framework & 4-Zone Policy](https://oriented-cells-site.oriented-cells.workers.dev/research.html#public-framework)).
+- **Pseudonymous, verification-first identity:** Published under **`OrientedCells Research`** (one independent private individual assisted by AI agents). Trust rests on independently reproducible proofs, SHA-256 outputs, and open repositories — never on personal titles or credentials. Calm, asynchronous, low-pressure operation (`AS-IS`, zero SLA).
 
 ---
 
@@ -14,16 +14,17 @@ OrientedCells is an independent research project exploring whether complex pheno
 
 | Who you are | Start here |
 | :--- | :--- |
-| **Curious Explorer** (general principles & vision) | [Website Overview (EN/CZ)](https://oriented-cells-site.oriented-cells.workers.dev/) · [8 Principles of Stable Systems](https://oriented-cells-site.oriented-cells.workers.dev/principles.html) |
-| **Domain Practitioner** (tools & reproducible outputs) | [Live Demo Gallery (`5` Real HTML5/SVG Demos)](https://oriented-cells-site.oriented-cells.workers.dev/demos.html) · [Tools Catalog (`9` Python `A3` + `5` Lean 4 `M3`)](https://oriented-cells-site.oriented-cells.workers.dev/tools.html) |
-| **Formal & Math Researcher** (Lean 4 proofs & preprints) | [Breakthroughs & Progress](https://oriented-cells-site.oriented-cells.workers.dev/progress.html) · [Verified Findings & Data Curation](https://oriented-cells-site.oriented-cells.workers.dev/progress.html#verified-findings) · [Research Core & Known Boundaries](https://oriented-cells-site.oriented-cells.workers.dev/research.html) |
+| **Curious Explorer** (plain-language overview & principles) | [Website Overview (EN)](https://oriented-cells-site.oriented-cells.workers.dev/) · [Český přehled (`/cz/`)](https://oriented-cells-site.oriented-cells.workers.dev/cz/) · [8 Principles of Stable Systems](https://oriented-cells-site.oriented-cells.workers.dev/principles.html) |
+| **Domain Practitioner** (tools & reproducible outputs) | [5 Live Demos (`SHA-256` & Lean 4 cert)](https://oriented-cells-site.oriented-cells.workers.dev/demos.html) · [Tools Catalog (`9` Live MIT Repos + 4 Dual/On-Prem)](https://oriented-cells-site.oriented-cells.workers.dev/tools.html) · [Verified Findings](https://oriented-cells-site.oriented-cells.workers.dev/progress.html#verified-findings) |
+| **Formal & Math Researcher** (Lean 4 proofs & open papers) | [4 Open Working Papers (`CC-BY-4.0`, LaTeX + Markdown + BibTeX)](https://oriented-cells-site.oriented-cells.workers.dev/research.html#papers) · [Breakthroughs & Progress](https://oriented-cells-site.oriented-cells.workers.dev/progress.html) · [Research Core & Boundaries](https://oriented-cells-site.oriented-cells.workers.dev/research.html) |
+| **AI Agents & Machine Readers** (clean Markdown & JSON) | [`/llms.txt`](https://oriented-cells-site.oriented-cells.workers.dev/llms.txt) · [`/llms-full.txt`](https://oriented-cells-site.oriented-cells.workers.dev/llms-full.txt) · [`/data/metrics.json`](https://oriented-cells-site.oriented-cells.workers.dev/data/metrics.json) · [`/data/papers.json`](https://oriented-cells-site.oriented-cells.workers.dev/data/papers.json) · [`/sitemap.xml`](https://oriented-cells-site.oriented-cells.workers.dev/sitemap.xml) |
 
 ---
 
-## Standalone Libraries & Tools (`AS-IS`)
+## Standalone Libraries & Tools (`9` Live Open MIT Repos, `AS-IS`)
 
-### Zero-Mathlib Lean 4 Libraries (`M3`, `< 200 MB` RAM, `< 2 s` build, `52/52` forged rejected)
-| Library | Public `PURE` Theorems | Scope |
+### `5` Zero-Mathlib Lean 4 Libraries (`405` Open MIT Theorems, `< 200 MB` RAM, `< 2 s` build, `52/52` forged rejected)
+| Library | Open MIT Theorems | Scope |
 | :--- | :---: | :--- |
 | **[ExactRankCert](https://github.com/oriented-cells/exact-rank-cert)** | `83` | Exact rational matrix rank certification (`rk_Q`, `KO-1`) |
 | **[ExactKnotZ](https://github.com/oriented-cells/exact-knot-z)** | `112` | Exact integer Kauffman bracket / Jones polynomial & `Q_56` mutant separation |
@@ -31,10 +32,16 @@ OrientedCells is an independent research project exploring whether complex pheno
 | **[PeriodSchurZ](https://github.com/oriented-cells/period-schur-z)** | `39` | Exact periodic identifiability, `pi(N)`, and integer Block Schur certification |
 | **[ToricLoopCert `v0.1.0`](https://github.com/oriented-cells/toric-loop-cert)** | `36` | Discrete toric loop homology on `T³`, division-free Haven ratio & Nyquist unwrapping certificates (`11/11` forged rejected) |
 
-### Zero-Dependency Python Tools (`A3`, `0` float / `0` RNG)
-- **Open Source (`AS-IS`, `MIT`, `10` export-ready / `9` live on GitHub):** [`lean-kernel-fasttrack`](https://github.com/oriented-cells/lean-kernel-fasttrack) (`K-04`, + `action.yml`), [`exactlink-z`](https://github.com/oriented-cells/exactlink-z) (`K-01`), [`slm-bitslice3d`](https://github.com/oriented-cells/slm-bitslice3d) (`K-07`), [`raf-crnt-audit v1.6.1`](https://github.com/oriented-cells/raf-crnt-audit) (`K-13`, + `action.yml`, `44` enzymatic GP on `Human-GEM v2.2.0` + `[F11]` filter + `SynLethDB 3.0`, screened across 108 BiGG models & empirically validated across 5 organisms (24/24 live NCBI PubMed citations verified)); `etg-portaudit` (`K-12`, pre-release cleanup).
+### `4` Live Zero-Dependency Python Tools (`MIT`, `0` float / `0` RNG) + Additional Validated Tools
+- **Live Open Source (`MIT`, `AS-IS`, `4` live on GitHub + `1` pre-release):** [`lean-kernel-fasttrack`](https://github.com/oriented-cells/lean-kernel-fasttrack) (`K-04`, + `action.yml`), [`exactlink-z`](https://github.com/oriented-cells/exactlink-z) (`K-01`), [`slm-bitslice3d`](https://github.com/oriented-cells/slm-bitslice3d) (`K-07`), [`raf-crnt-audit v1.6.1`](https://github.com/oriented-cells/raf-crnt-audit) (`K-13`, + `action.yml`, `44` enzymatic GP on `Human-GEM v2.2.0` + `[F11]` filter + `SynLethDB 3.0`, screened across 108 BiGG models & empirically validated across 5 organisms (24/24 live NCBI PubMed citations verified)); `etg-portaudit` (`K-12`, pre-release cleanup).
 - **Dual-License (`AGPL-3.0` + Self-Serve One-Time Commercial `AS-IS`):** `ionicloop-xray v1.1.1` (`K-02`, `84.8×` faster exact `Lk`), `hiddenstate-witness` (`K-03`), `fermat-regge-ndt` (`K-05`).
 - **On-Premises Self-Serve `AS-IS`:** `cycleledger-cert v1.1.0` (`K-16`, `< 0.72 s` local `PURE []` Lean 4 cycle certification — downloadable proof certificate on [Live Demo Gallery](https://oriented-cells-site.oriented-cells.workers.dev/demos.html#demo-k16)).
+
+### `4` Open Working Papers & Technical Reports (`CC-BY-4.0`, Zone 1–2, Directly on Web)
+1. **[Asymptotic Separation of 4-Point ETG Tensors (`96/96` Lean 4 Theorems)](https://oriented-cells-site.oriented-cells.workers.dev/paper-etg-emcp.html)** — full LaTeX preprint (`etg-emcp-separation-2026.tex`, SHA-256 verified) + Markdown + BibTeX.
+2. **[Eliminating Zero-Net-Flux Cage Distortion in Solid-State Electrolytes](https://oriented-cells-site.oriented-cells.workers.dev/paper-toric-electrolytes.html)** — discrete toric homology & `ToricLoopCert v0.1.0` on public argyrodite AIMD trajectories (`95.9%` zero-net-flux loops, `23.6×` collective conductivity).
+3. **[Exact Integer Metabolic Topology Auditing (`108` BiGG & `Human-GEM v2.2.0`)](https://oriented-cells-site.oriented-cells.workers.dev/paper-metabolic-topology.html)** — `45,081` FBA-blind cofactor pools, `88.6%` non-paralog convergence (`31.82×` STRING), `4` Human-GEM & `985` SynLethDB curation fixes (*computational research only — not medical advice*).
+4. **[Machine-Checked Formal Libraries Below 450 MB RAM in Lean `v4.38`](https://oriented-cells-site.oriented-cells.workers.dev/paper-lean4-low-ram.html)** — `405` zero-Mathlib MIT theorems (`52/52` forged rejected) and empirical `Init`-only memory pitfalls.
 
 ---
 
@@ -42,13 +49,13 @@ OrientedCells is an independent research project exploring whether complex pheno
 
 We apply the **exact same thermodynamic principles** that guide our research (`ρ < 0.35`, open excess export, protection against jamming) to how we operate:
 
-- **One independent individual + AI agents:** OrientedCells is maintained by a **single private individual** assisted by a team of AI agents — not a venture-backed company or service agency.
+- **One independent individual + AI agents:** OrientedCells is maintained by a **single private individual** (`OrientedCells Research`) assisted by a team of AI agents — not a venture-backed company or service agency.
 - **Protecting low cognitive load:** We deliberately **refuse to build products, services, or contractual obligations that force reactive actions** or increase operational pressure (zero SLAs, zero forced deadlines, zero paid support, zero bespoke roadmap control).
-- **Primarily passive voluntary donations & sponsorships:** At least to begin with, we have chosen to sustain our work **primarily through passive voluntary donations and sponsorships** — from a one-time coffee (**from €2 / $2 / ~50 CZK**) up to recurring monthly or corporate patronage, strictly separated from scientific independence.
+- **Primarily passive voluntary donations & sponsorships:** At least to begin with, we sustain our work **primarily through passive voluntary donations and sponsorships** — from a one-time coffee (**from €2 / $2 / ~50 CZK**) up to recurring monthly or corporate patronage, strictly separated from scientific independence.
 - **Physical-world transfer & independent partnerships:** Software and theory remain 100% independent; where real-world impact requires costly physical hardware, laboratories, or industrial fabrication, we welcome independent collaboration, grants, or non-exclusive licenses without employment ties or loss of autonomy.
 - **Optional later path (zero reactive commitment):** Self-serve one-time `AS-IS` commercial licenses via Merchant of Record for selected closed-source uses of Dual-License/on-prem modules are strictly an optional later path — never a reactive service or Day-1 product obligation.
 
-👉 **Support channels, cognitive-load ethos & feedback policy:** [Support & Feedback](https://oriented-cells-site.oriented-cells.workers.dev/support.html#cognitive-load) · [FEEDBACK_POLICY.md](https://github.com/oriented-cells/.github/blob/main/FEEDBACK_POLICY.md)
+👉 **Pseudonymous identity, support channels & feedback policy:** [Support, Identity & Feedback](https://oriented-cells-site.oriented-cells.workers.dev/support.html#identity) · [FEEDBACK_POLICY.md](https://github.com/oriented-cells/.github/blob/main/FEEDBACK_POLICY.md)
 
 ---
 
@@ -61,4 +68,4 @@ All repositories are maintained asynchronously in calm batches (`AS-IS`, no SLA,
 
 ---
 
-*Česky:* Nezávislý výzkumný projekt vedený jedním nezávislým člověkem (soukromou osobou) s pomocí týmu AI agentů — zaměřený na přesné základy, strojově ověřené důkazy v Lean 4 (`3 437` `PURE` vět ve `107` modulech = `405` veřejně ověřitelných v `5` `M3` knihovnách + `3 032` interních, `0` `sorry`, `0` RNG), `5` reálných ukázek na webu, dedikovanou stránku průlomů a skládacího archivu (`progress.html`), ověřené nálezy a kuraci veřejných dat (`progress.html#verified-findings`) a praktické bez-závislostní nástroje. Stejné termodynamické principy ochrany nízké kognitivní zátěže (`ρ < 0,35`) uplatňujeme i na sebe: bez reaktivních produktů či SLA, udržitelnost primárně přes pasivní dobrovolné dary a sponzorství. Kompletní dvojjazyčná (`EN/CZ`) prezentace žije na `https://oriented-cells-site.oriented-cells.workers.dev`.
+*Česky:* Nezávislý výzkumný projekt vedený pod pseudonymní identitou **OrientedCells Research** (jeden nezávislý člověk s pomocí týmu AI agentů) — zaměřený na přesné základy a strojově ověřené důkazy v Lean 4 (**`405`** veřejně ověřitelných otevřených MIT vět v `5` samostatných knihovnách + **`3 092`** strojově ověřených vět v interním výzkumném jádru = **`3 497`** vět ve **`109`** modulech, `0` `sorry`, `0` RNG), **`9`** živých MIT repozitářů (`5` Lean 4 + `4` Python), **`5`** reálných ukázek s `SHA-256`, **`4`** veřejné vědecké práce přímo na webu (`CC-BY-4.0`, LaTeX + Markdown + BibTeX) a strojové rozhraní pro AI agenty (`/llms.txt`). Čistá česká verze webu žije na `https://oriented-cells-site.oriented-cells.workers.dev/cz/` a anglická na `https://oriented-cells-site.oriented-cells.workers.dev/`.
